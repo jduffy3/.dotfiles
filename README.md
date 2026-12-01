@@ -23,44 +23,10 @@ Files are named `dot-<name>` and Stow's `--dotfiles` flag links them as
 
 ## Setup on a new Mac
 
-1. Install [Homebrew](https://brew.sh), then the tools this config expects:
-
-   ```sh
-   brew install stow fzf neovim tmux gh
-   brew install --cask nikitabobko/tap/aerospace
-   ```
-
-2. Install [mise](https://mise.jdx.dev) (it installs to `~/.local/bin/mise`):
-
-   ```sh
-   curl https://mise.run | sh
-   ```
-
-3. Clone and link. Create `~/.config` first so Stow links each app's folder
-   inside it instead of replacing `~/.config` itself with a link:
-
-   ```sh
-   git clone git@github.com:jduffy3/.dotfiles.git ~/Developer/jduffy3/.dotfiles
-   mkdir -p ~/.config
-   cd ~/Developer/jduffy3/.dotfiles && stow --dotfiles -t ~ .
-   ```
-
-   Stow refuses to overwrite existing files. Move any conflicting files it
-   reports (e.g. a default `~/.zshrc`) out of the way and run it again.
-
-4. Install Oh My Zsh without letting it replace the linked `~/.zshrc`:
-
-   ```sh
-   RUNZSH=no KEEP_ZSHRC=yes sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
-   ```
-
-5. Install the global tools from `dot-config/mise/config.toml`:
-
-   ```sh
-   mise install
-   ```
-
-Open a new terminal to load everything.
+The [dev-setup](https://github.com/jduffy3/dev-setup) Ansible playbook does
+the whole setup: it installs the Homebrew packages, clones this repo to
+`~/Developer/jduffy3/.dotfiles`, links it with Stow, installs Oh My Zsh, and
+installs mise and the tools in `dot-config/mise/config.toml`. See its README.
 
 ## Day to day
 
