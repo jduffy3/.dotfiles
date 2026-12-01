@@ -1,0 +1,6 @@
+# replaces stow's default ignore list
+\.git
+\.gitignore
+\.stow-local-ignore
+README.*
+LICENSE.*
