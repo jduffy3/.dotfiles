@@ -39,9 +39,9 @@ Files are named `dot-<name>` and Stow's `--dotfiles` flag links them as
    inside it instead of replacing `~/.config` itself with a link:
 
    ```sh
-   git clone git@github.com:jduffy3/.dotfiles.git ~/.dotfiles
+   git clone git@github.com:jduffy3/.dotfiles.git ~/Developer/jduffy3/.dotfiles
    mkdir -p ~/.config
-   cd ~/.dotfiles && stow --dotfiles -t ~ .
+   cd ~/Developer/jduffy3/.dotfiles && stow --dotfiles -t ~ .
    ```
 
    Stow refuses to overwrite existing files. Move any conflicting files it
@@ -63,9 +63,9 @@ Open a new terminal to load everything.
 
 ## Day to day
 
-- Edit files in `~/.dotfiles`; the links mean changes apply immediately.
-- After adding a new file or folder, run `stow --dotfiles -t ~ .` again from
-  `~/.dotfiles` to link it.
+- Edit files in `~/Developer/jduffy3/.dotfiles`; the links mean changes apply immediately.
+- After adding a new file or folder, run `stow --dotfiles -t ~ .` again from the
+  repo to link it.
 - Change a global tool version with `mise use -g <tool>@<version>`. It writes to
   `dot-config/mise/config.toml`, so commit the change.
 - Projects pick their own versions from `mise.toml` or `.tool-versions`.
