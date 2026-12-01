@@ -501,7 +501,7 @@ require('lazy').setup({
       --  See `:help lsp-config` for information about keys and how to configure
       local servers = {
         ['ruby-lsp'] = {
-          cmd = { vim.fn.expand '~/.asdf/shims/ruby-lsp' },
+          cmd = { 'ruby-lsp' },
         },
         --
         -- Some languages (like typescript) have entire language plugins that can be useful:

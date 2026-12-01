@@ -1,0 +1,2 @@
+[tools]
+ruby = { version = "3.4.1", postinstall = "gem install ruby-lsp" }
