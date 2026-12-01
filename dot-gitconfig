@@ -17,9 +17,8 @@
 
 [init]
 	defaultBranch = main
-	templatedir = ~/.git_template
 [core]
-	excludesfile = /Users/james/.gitignore
+	excludesfile = ~/.gitignore
 [column]
 	ui = auto
 [branch]

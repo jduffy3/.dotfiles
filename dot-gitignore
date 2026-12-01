@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# vim/nvim swap files
+*.swp
+*.swo

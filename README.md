@@ -10,6 +10,7 @@ macOS config for zsh, Neovim, tmux, AeroSpace, git, gh and mise, linked into
 | `dot-zshrc`              | `~/.zshrc`            | Oh My Zsh (no plugins), aliases, fzf, mise     |
 | `dot-zprofile`           | `~/.zprofile`         | Homebrew env, `~/.local/bin` on `PATH`         |
 | `dot-gitconfig`          | `~/.gitconfig`        |                                                |
+| `dot-gitignore`          | `~/.gitignore`        | global git ignores (`core.excludesfile`)       |
 | `dot-config/nvim`        | `~/.config/nvim`      | based on kickstart.nvim                        |
 | `dot-config/tmux`        | `~/.config/tmux`      |                                                |
 | `dot-config/aerospace`   | `~/.config/aerospace` |                                                |
